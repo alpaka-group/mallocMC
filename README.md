@@ -75,6 +75,9 @@ Literature
 
 Just an incomplete link collection for now:
 
+- [Paper](https://doi.org/10.1109/ISPDC69862.2026.00018) on FlatterScatter in
+  mallocMC by Julian Lenz, René Widera and Michael Bussmann (2026)
+
 - [Paper](https://doi.org/10.1109/InPar.2012.6339604) by
   Markus Steinberger, Michael Kenzel, Bernhard Kainz and Dieter Schmalstieg
 
